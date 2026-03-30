@@ -1,0 +1,96 @@
+// EXERCISE 1 - MIXIN + INTERPOLATION
+
+@mixin button($name, $fontSize, $width, $bgColor) {
+    .btn-#{$name} {
+      font-size: $fontSize;
+      width: $width;
+      background-color: $bgColor;
+      color: purple;
+      padding: 10px;
+      border: none;
+      cursor: pointer;
+    }
+  }
+  
+  @include button("important", 18px, 150px, red);
+  @include button("secondary", 16px, 120px, blue);
+  
+    // EXERCISE 2 - LIST + NTH
+  
+  $font-sizes: 100%, 110%, 120%, 130%, 140%;
+  
+  @mixin heading-size($level) {
+    font-size: nth($font-sizes, $level);
+  }
+  
+  h6 { @include heading-size(1); }
+  h7 { @include heading-size(2); }
+  h8 { @include heading-size(3); }
+  h9 { @include heading-size(4); }
+  h10 { @include heading-size(5); }
+  
+    // EXERCISE 3 - @each DAYS
+
+  $days: 
+    ("Monday", lightblue),
+    ("Tuesday", lightgreen),
+    ("Wednesday", lightyellow),
+    ("Thursday", lightpink),
+    ("Friday", lightcoral),
+    ("Saturday", lightgray),
+    ("Sunday", lavender);
+  
+  @each $day, $color in $days {
+    .day-#{$day} {
+      background-color: $color;
+      padding: 20px;
+      border-radius: 10px;
+      font-weight: bold;
+    }
+  }
+  
+  // EXERCISE 4 - @for LOOP
+  
+  @for $i from 1 through 10 {
+    .font#{$i} {
+      font-weight: $i * 100;
+    }
+  }
+  
+  // EXERCISE 5 - MAPS (MARCH MADNESS)
+  
+  $teams: (
+    "UConn": navy,
+    "Michigan": gold,
+    "Illinois": red,
+    "Arizona": blue
+  );
+  
+  @each $team, $color in $teams {
+    .team-#{$team} {
+      color: $color;
+      font-weight: bold;
+    }
+  }
+  
+  // EXERCISE 6 - SEASONS MIXIN
+  // Implemented an extra font locator to make the emojis appear
+  
+  $seasons: (
+    "spring": "🌸",
+    "summer": "☀️",
+    "fall": "🍂",
+    "winter": "❄️"
+  );
+  
+  @mixin season-heading($season) {
+    &::after {
+      content: map-get($seasons, $season);
+      margin-left: 10px;
+    }
+  }
+  
+  h1.spring { @include season-heading("spring"); }
+  h1.summer { @include season-heading("summer"); }
+  h1.fall   { @include season-heading("fall"); }
+  h1.winter { @include season-heading("winter"); }

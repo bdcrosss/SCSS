@@ -1,0 +1,58 @@
+body {
+    font-family: 'Roboto', sans-serif;
+  }
+
+.btn-important {
+    font-size: 18px;
+    width: 150px;
+    background-color: rgb(243, 145, 145);
+    color: purple;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+  }
+  
+  .btn-secondary {
+    font-size: 18px;
+    width: 150px;
+    background-color: rgb(141, 141, 237);
+    color: purple;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+  }
+  
+  h6 { font-size: 100%; }
+  h7 { font-size: 110%; }
+  h8 { font-size: 120%; }
+  h9 { font-size: 130%; }
+  h10 { font-size: 140%; }
+  
+  .day-Monday { background-color: lightblue; padding: 20px; border-radius: 10px; font-weight: bold; }
+  .day-Tuesday { background-color: lightgreen; padding: 20px; border-radius: 10px; font-weight: bold; }
+  .day-Wednesday { background-color: lightyellow; padding: 20px; border-radius: 10px; font-weight: bold; }
+  .day-Thursday { background-color: lightpink; padding: 20px; border-radius: 10px; font-weight: bold; }
+  .day-Friday { background-color: lightcoral; padding: 20px; border-radius: 10px; font-weight: bold; }
+  .day-Saturday { background-color: lightgray; padding: 20px; border-radius: 10px; font-weight: bold; }
+  .day-Sunday { background-color: lavender; padding: 20px; border-radius: 10px; font-weight: bold; }
+  
+  .font1 { font-weight: 100; }
+  .font2 { font-weight: 200; }
+  .font3 { font-weight: 300; }
+  .font4 { font-weight: 400; }
+  .font5 { font-weight: 500; }
+  .font6 { font-weight: 600; }
+  .font7 { font-weight: 700; }
+  .font8 { font-weight: 800; }
+  .font9 { font-weight: 900; }
+  .font10 { font-weight: 1000; }
+  
+  .team-UConn { color: navy; font-weight: bold; }
+  .team-Illinois { color: gold; font-weight: bold; }
+  .team-Michigan { color: red; font-weight: bold; }
+  .team-Arizona { color: blue; font-weight: bold; }
+  
+  h1.spring::after { content: "🌸"; margin-left: 10px; }
+  h1.summer::after { content: "☀️"; margin-left: 10px; }
+  h1.fall::after { content: "🍂"; margin-left: 10px; }
+  h1.winter::after { content: "❄️"; margin-left: 10px; }
